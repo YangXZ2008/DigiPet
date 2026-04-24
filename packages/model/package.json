@@ -1,0 +1,6 @@
+{
+  "name": "@digipet/model",
+  "private": true,
+  "version": "0.0.0",
+  "description": "[1] 3D cat model, rig, and animation library"
+}

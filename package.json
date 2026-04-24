@@ -1,0 +1,9 @@
+{
+  "name": "digipet",
+  "private": true,
+  "version": "0.0.0",
+  "description": "A 3D AI replica of your cat",
+  "workspaces": [
+    "packages/*"
+  ]
+}

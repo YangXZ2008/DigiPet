@@ -1,0 +1,6 @@
+{
+  "name": "@digipet/mocap",
+  "private": true,
+  "version": "0.0.0",
+  "description": "[4] Motion capture — raw footage, observations, extracted state sequences"
+}

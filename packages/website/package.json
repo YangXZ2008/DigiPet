@@ -1,0 +1,6 @@
+{
+  "name": "@digipet/website",
+  "private": true,
+  "version": "0.0.0",
+  "description": "[5] React + Three.js runtime where the cat lives"
+}

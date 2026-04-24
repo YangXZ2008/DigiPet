@@ -1,0 +1,6 @@
+{
+  "name": "@digipet/brain",
+  "private": true,
+  "version": "0.0.0",
+  "description": "[2] Time-inhomogeneous semi-Markov behavior engine"
+}
